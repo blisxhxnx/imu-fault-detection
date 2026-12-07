@@ -1,0 +1,4 @@
+datasets/all_combined.csv
+Pre?processed?dataset/IMU_Acc_Gyro_20Hz?-processed.csv
+optimized_fault_detection_results.csv
+*.asv
